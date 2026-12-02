@@ -39,6 +39,8 @@ Rules:
 
 ## 2. Call `claimdiff_check`
 
+(If the `claimdiff_*` MCP tools are not connected in this session yet, tell the user `.claimdiff/summary.md` is ready and they can attach the local verification server once with `npx -y claimdiff-mcp@latest install --claude` or open the clickable guide immediately with `npx -y claimdiff-mcp@latest open`, then stop here.)
+
 With no arguments it compares the uncommitted working tree with the latest commit. If you committed your work, pass the commit before your first change as `base` and your last commit as `head`.
 
 Read the result:
