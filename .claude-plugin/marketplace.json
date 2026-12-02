@@ -6,12 +6,12 @@
   },
   "metadata": {
     "description": "Review what your AI agent changed: click each claimed feature to see its diff, and get warned when the summary and the code don't match. Works with Cursor, Claude Code, DeepSeek.",
-    "version": "0.1.0"
+    "version": "0.1.1"
   },
   "plugins": [
     {
       "name": "claimdiff",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "Review what your AI agent changed: click each claimed feature to see its diff, and get warned when the summary and the code don't match. Works with Cursor, Claude Code, DeepSeek.",
       "author": {
         "name": "Zhiyuan Vision",

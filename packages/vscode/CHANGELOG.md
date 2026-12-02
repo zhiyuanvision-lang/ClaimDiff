@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Plugin manifests for Cursor and other agent-plugin directories, and author and logo metadata for Google Antigravity.
+- Packaging: the VS Code Marketplace listing now has an icon and a changelog.
+
 ## 0.1.0
 
 First release.
