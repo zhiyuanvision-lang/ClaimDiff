@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F65E3F"/>
+      <stop offset="100%" stop-color="#D7371D"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="54.5" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="3"/>
+
+  <!-- Left main vertical Git diff trunk -->
+  <path d="M 86 72 L 86 184" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>
+  <!-- Right smooth S-curve claim branch -->
+  <path d="M 86 184 C 86 128, 170 144, 170 90 L 170 72" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/>
+  <!-- Dotted comparison link between Diff and Claim nodes (optically centered) -->
+  <circle cx="123" cy="72" r="3.2" fill="rgba(255,255,255,0.58)"/>
+  <circle cx="136.5" cy="72" r="3.2" fill="rgba(255,255,255,0.58)"/>
+
+  <!-- Commit / verification nodes -->
+  <circle cx="86" cy="184" r="20" fill="#E34328" stroke="#FFFFFF" stroke-width="11"/>
+  <circle cx="86" cy="72" r="20" fill="#EE4F33" stroke="#FFFFFF" stroke-width="11"/>
+  <circle cx="170" cy="72" r="22" fill="#FFFFFF"/>
+  <path d="M 161 72.5 L 167.5 79 L 180 66" fill="none" stroke="#E03D22" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

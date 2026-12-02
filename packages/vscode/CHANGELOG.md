@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- New icon.
+
 ## 0.1.1
 
 - Plugin manifests for Cursor and other agent-plugin directories, and author and logo metadata for Google Antigravity.
