@@ -1,0 +1,24 @@
+{
+  "name": "claimdiff",
+  "displayName": "AI Code Review & Diff Summary · ClaimDiff",
+  "description": "Review what your AI agent changed: click each claimed feature to see its diff, and get warned when the summary and the code don't match. Works with Cursor, Claude Code, DeepSeek.",
+  "version": "0.1.0",
+  "keywords": [
+    "code review",
+    "ai code review",
+    "diff",
+    "git diff",
+    "agent",
+    "ai changes",
+    "summary",
+    "pr review",
+    "verify",
+    "cursor",
+    "claude code",
+    "deepseek",
+    "代码审查",
+    "代码评审",
+    "改动导读",
+    "diff 对比"
+  ]
+}

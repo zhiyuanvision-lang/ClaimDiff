@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "claimdiff": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/bin/claimdiff.cjs", "mcp"]
+    }
+  }
+}

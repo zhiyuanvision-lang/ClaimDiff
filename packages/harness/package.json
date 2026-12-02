@@ -1,0 +1,60 @@
+{
+  "name": "dsh-claimdiff",
+  "version": "0.1.0",
+  "description": "Review what your AI agent changed: click each claimed feature to see its diff, and get warned when the summary and the code don't match. Works with Cursor, Claude Code, DeepSeek.",
+  "type": "module",
+  "homepage": "https://zhiyuanv.com/software.html",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "claimdiff",
+    "code review",
+    "ai code review",
+    "diff",
+    "git diff",
+    "agent",
+    "ai changes",
+    "summary",
+    "pr review",
+    "verify",
+    "cursor",
+    "claude code",
+    "deepseek",
+    "代码审查",
+    "代码评审",
+    "改动导读",
+    "diff 对比"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Changelog
+
+## 0.1.0
+
+First release.
+
+- Click a feature in the agent's summary to see the code behind it, grouped by file.
+- Warnings when a feature has no code behind it, when code is changed but no feature mentions it, and when a listed file's change contains none of the names given for it.
+- Works with VS Code, Cursor, Claude Code, Antigravity and DeepSeek Harness; one account and one purchase for all of them.
+- 3-day free trial, then a one-time purchase (¥39.9 / $19.9).
