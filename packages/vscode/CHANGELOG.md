@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Updated store titles, bilingual documentation, Official MCP Registry manifest (`server.json`), and DeepSeek Harness Chinese detail page (`README.zh.md`).
+
 ## 0.1.2
 
 - New icon.

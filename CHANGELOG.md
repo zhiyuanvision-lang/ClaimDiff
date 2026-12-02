@@ -1,0 +1,23 @@
+# Changelog
+
+## 0.1.3
+
+- Updated store titles, bilingual documentation, Official MCP Registry manifest (`server.json`), and DeepSeek Harness Chinese detail page (`README.zh.md`).
+
+## 0.1.2
+
+- New icon.
+
+## 0.1.1
+
+- Plugin manifests for Cursor and other agent-plugin directories, and author and logo metadata for Google Antigravity.
+- Packaging: the VS Code Marketplace listing now has an icon and a changelog.
+
+## 0.1.0
+
+First release.
+
+- Click a feature in the agent's summary to see the code behind it, grouped by file.
+- Warnings when a feature has no code behind it, when code is changed but no feature mentions it, and when a listed file's change contains none of the names given for it.
+- Works with VS Code, Cursor, Claude Code, Antigravity and DeepSeek Harness; one account and one purchase for all of them.
+- 3-day free trial, then a one-time purchase (¥39.9 / $19.9).

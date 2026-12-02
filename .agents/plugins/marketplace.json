@@ -8,8 +8,8 @@
     {
       "name": "claimdiff",
       "source": "./",
-      "version": "0.1.2",
-      "description": "Review what your AI agent changed: click each claimed feature to see its diff, and get warned when the summary and the code don't match. Works with Cursor, Claude Code, DeepSeek."
+      "version": "0.1.3",
+      "description": "Verify what your AI coding agent actually changed: turn messy git diffs into a clickable feature-by-feature review guide, and catch unimplemented claims or silent code edits across Cursor, Claude Code, VS Code & DeepSeek."
     }
   ]
 }
