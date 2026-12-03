@@ -1,6 +1,6 @@
 {
   "name": "dsh-claimdiff",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Verify what your AI coding agent actually changed: turn messy git diffs into a clickable feature-by-feature review guide, and catch unimplemented claims or silent code edits across Cursor, Claude Code, VS Code & DeepSeek.",
   "type": "module",
   "homepage": "https://zhiyuanv.com/claimdiff.html",

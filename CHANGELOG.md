@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.4
+
+- Signed-in Pro accounts stay signed in: a session now lasts 30 days from its last use, and a brief sign-out from the server no longer drops Pro while you are offline.
+- If a WeChat QR code expires, "Refresh" now restarts the purchase instead of doing nothing.
+- After the trial, `claimdiff check` and `claimdiff export` in the terminal show the paywall like every other surface.
+- Release hardening: the MCP Registry workflow pins and checksums its publisher, and the store token is no longer passed on the command line.
+
 ## 0.1.3
 
 - Updated store titles, bilingual documentation, Official MCP Registry manifest (`server.json`), and DeepSeek Harness Chinese detail page (`README.zh.md`).
