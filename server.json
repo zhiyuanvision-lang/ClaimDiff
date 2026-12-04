@@ -3,7 +3,7 @@
   "name": "io.github.zhiyuanvision-lang/claimdiff-ai-code-review-diff",
   "title": "AI Code Review & Git Diff · ClaimDiff",
   "description": "Agent-native code review: group massive git diffs by optimization point to multiply review speed.",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "websiteUrl": "https://zhiyuanv.com/claimdiff.html",
   "icons": [
     {
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "claimdiff-mcp",
-      "version": "0.1.9",
+      "version": "0.1.10",
       "transport": {
         "type": "stdio"
       },

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.10
+
+- Scoped `packages/claude-plugin/` to a pure declarative Markdown workflow skill linking to `zhiyuanv.com/claimdiff.html` without undeclared local MCP server commands (`DP_TAG_BOUNCE` compliance).
+
 ## 0.1.9
 
 - Aligned Claude plugin `displayName` to `AI Code Review & Git Diff · ClaimDiff` for directory search discovery, and scoped `packages/claude-plugin/LICENSE.md` to the pure-Markdown Claude Skill package (zero telemetry and zero external network calls).
