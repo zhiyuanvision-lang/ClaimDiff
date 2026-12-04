@@ -6,12 +6,12 @@
   },
   "metadata": {
     "description": "Code review built for AI coding agents: traditional git diff breaks down on massive multi-file agent edits. ClaimDiff groups scattered hunks around each optimization point to multiply review speed, while catching unimplemented claims and silent edits.",
-    "version": "0.1.8"
+    "version": "0.1.9"
   },
   "plugins": [
     {
       "name": "claimdiff",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "description": "Code review built for AI coding agents: traditional git diff breaks down on massive multi-file agent edits. ClaimDiff groups scattered hunks around each optimization point to multiply review speed, while catching unimplemented claims and silent edits.",
       "author": {
         "name": "Zhiyuan Vision",

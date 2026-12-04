@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.9
+
+- Aligned Claude plugin `displayName` to `AI Code Review & Git Diff · ClaimDiff` for directory search discovery, and scoped `packages/claude-plugin/LICENSE.md` to the pure-Markdown Claude Skill package (zero telemetry and zero external network calls).
+
 ## 0.1.8
 
 - Added interactive 3-step VS Code walkthrough, gentle 5-star review / GitHub Star invitation, and `ClaimDiff: Rate 5 Stars` command.

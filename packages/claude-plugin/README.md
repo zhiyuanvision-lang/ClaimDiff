@@ -1,4 +1,4 @@
-# ClaimDiff — AI Code Review & Git Diff Verification Skill
+# AI Code Review & Git Diff · ClaimDiff
 
 Code review purpose-built for AI coding agents. Traditional file-by-file `git diff` tools break down when Claude edits a dozen files and hundreds of lines in a single turn.
 
@@ -20,7 +20,7 @@ npx -y claimdiff-mcp@latest open
 
 ## Privacy & Local Processing
 
-100% local processing: your source code, `git diff`, file paths, and `.claimdiff/summary.md` stay strictly on your computer and are never uploaded to any server.
+100% local, zero-telemetry skill package: this Claude Directory skill ships only declarative Markdown instructions, executes no background code, makes zero external network calls, and sends no usage data off-platform. Your source code, `git diff`, file paths, and `.claimdiff/summary.md` stay strictly on your computer and are never uploaded to any server.
 
 - **Product Guide & Documentation**: https://zhiyuanv.com/claimdiff.html
 - **Privacy Policy**: https://zhiyuanv.com/software.html#claimdiff-privacy
