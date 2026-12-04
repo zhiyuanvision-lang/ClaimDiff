@@ -1,7 +1,7 @@
 {
   "name": "claimdiff",
   "displayName": "Code Review & Diff · ClaimDiff",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Verify what your AI coding agent actually changed: turn messy git diffs into a clickable feature-by-feature review guide, and catch unimplemented claims or silent code edits across Cursor, Claude Code, VS Code & DeepSeek.",
   "author": {
     "name": "Zhiyuan Vision",

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.5
+
+- Added a custom editor for `.claimdiff/summary.md` in VS Code, Cursor, and Antigravity IDE, with an editor title action to open the change guide directly in the editor pane.
+- Improved Antigravity IDE and sidecar integration: `claimdiff_open` opens the native editor pane when available, resolves the active repository automatically when no path is passed, and supports sandboxed sidecar query parameters.
+- Refreshed the change guide UI with summary stat badges, collapsible file diff cards, and direct open-in-editor links.
+
 ## 0.1.4
 
 - Signed-in Pro accounts stay signed in: a session now lasts 30 days from its last use, and a brief sign-out from the server no longer drops Pro while you are offline.
