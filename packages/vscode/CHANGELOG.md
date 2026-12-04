@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.8
+
+- Added interactive 3-step VS Code walkthrough, gentle 5-star review / GitHub Star invitation, and `ClaimDiff: Rate 5 Stars` command.
+- Added real-UI bilingual animated demo GIFs across GitHub, npm, Open VSX, VS Code Marketplace, and DeepSeek Harness listings, plus `llms-install.md` for one-click Cline MCP setup.
+- Added WorkBuddy (`claimdiff-workbuddy`), Qoder plugin (`claimdiff-qoder`), and version-synced Qoder single-skill submission bundle (`claimdiff-qoder-skill`).
+
+## 0.1.7
+
+- Refined marketplace descriptions and agentic code-review keywords for massive multi-file diffs.
+
 ## 0.1.6
 
 - Unified Chinese and English marketplace display title to `AI Code Review & Git Diff · ClaimDiff` and optimized search keyword ordering across stores.
