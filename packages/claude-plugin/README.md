@@ -1,8 +1,8 @@
 # ClaimDiff — AI Code Review & Git Diff Verification Skill
 
-Verify what Claude changed against your real local `git diff`.
+Code review purpose-built for AI coding agents. Traditional file-by-file `git diff` tools break down when Claude edits a dozen files and hundreds of lines in a single turn.
 
-When Claude finishes editing code, the **ClaimDiff** skill guides it to write a structured, feature-by-feature change manifest (`.claimdiff/summary.md`) mapping each claimed feature to its exact relative file paths and modified functions/classes/routes.
+When Claude finishes editing code, **ClaimDiff** aggregates scattered code changes around every feature and optimization point in `.claimdiff/summary.md`, mapping each point to its exact relative file paths and modified functions/classes/routes to multiply your review speed.
 
 ## Optional: Local Clickable Diff Panel & Mismatch Warnings (MCP App)
 

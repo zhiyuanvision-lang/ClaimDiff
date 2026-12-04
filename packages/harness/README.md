@@ -1,8 +1,10 @@
 # Code Review & Diff · ClaimDiff (for DeepSeek Harness)
 
-**Verify what your AI coding agent actually changed — right inside the DeepSeek Harness sidebar.**
+**Code review purpose-built for AI coding agents — right inside the DeepSeek Harness sidebar.**
 
-When DeepSeek Harness finishes editing code across multiple files, click the **`ClaimDiff`** button on the document preview toolbar to open an interactive, feature-by-feature change guide for your session's Git repository:
+AI agents routinely modify dozens of files and hundreds of lines in a single turn — far too much for traditional file-by-file Git diff tools. Click **`ClaimDiff`** on the document preview toolbar to aggregate scattered code changes around every feature and optimization point your agent produced, multiplying code review speed:
+
+![ClaimDiff Demo](https://www.zhiyuanv.com/gifs/demo-claimdiff-en.gif)
 
 - **Click each claimed feature** to see the exact `git diff` hunks behind it.
 - **Catch unimplemented claims**: Highlights features in `.claimdiff/summary.md` that have no matching code changes.

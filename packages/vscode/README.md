@@ -2,8 +2,10 @@
 
 **[English Guide ↓](#english-guide) · [🌐 官方网站与文档](https://www.zhiyuanv.com/claimdiff.html) · [📦 GitHub Releases](https://github.com/zhiyuanvision-lang/ClaimDiff/releases)**
 
-**AI 智能体一次改了十几个文件，嘴上说全做好了，你敢不看代码直接提交吗？**  
-**ClaimDiff** 在本地把 AI 编程助手（Cursor / Claude Code / Copilot / DeepSeek）输出的总结与真实的 **`git diff`** 交叉核对，变成一份**可点击逐项核对的改动导读**：点击任一功能点直接查看背后的真实代码块；**AI 说了没改、或偷偷改了没说的地方自动亮灯预警**。
+**AI Agent 一次改几十个文件、上千行代码，传统按文件平铺的 Git Review 工具早已扛不住。**  
+**ClaimDiff** 专为 AI Agent 编程（Cursor / Claude Code / Copilot / DeepSeek / Antigravity）量身打造：围绕 Agent 输出的**每一个优化点与功能项，自动聚合散落在多文件中的全部代码修改**，把杂乱庞大的 `git diff` 变成一份**按意图组织的可点击改动导读**，成倍提升 Code Review 效率；同时自动亮灯预警**「说了没改」的虚报与「改了没说」的暗改**。
+
+![ClaimDiff 按优化点聚合代码改动演示](https://www.zhiyuanv.com/gifs/demo-claimdiff-zh.gif)
 
 ---
 
@@ -38,9 +40,11 @@
 
 ## English Guide — Code Review & Diff · ClaimDiff
 
-**Verify what your AI coding agent says it built against what it actually changed in `git diff`.**
+**AI coding agents edit too much code for traditional Git review tools. ClaimDiff is purpose-built for agentic coding.**
 
-After Cursor, Claude Code, or another coding agent finishes a task, **ClaimDiff** turns its summary into a **clickable change guide** right inside your editor:
+When Cursor, Claude Code, Copilot, or DeepSeek modifies dozens of files and hundreds of lines in a single turn, flat alphabetical `git diff` dumps break down. **ClaimDiff** aggregates scattered code changes around every feature and optimization point your agent produced, turning an overwhelming diff into a **clickable, intent-grouped change guide** that multiplies code review speed:
+
+![ClaimDiff Interactive Feature-to-Diff Aggregation Demo](https://www.zhiyuanv.com/gifs/demo-claimdiff-en.gif)
 - **Click any claimed feature** to inspect the exact diff hunks behind it, and click any hunk to jump straight to the file and line.
 - **Catch unimplemented claims**: Get warned when the summary claims a feature or file path that has no matching change in `git diff`.
 - **Catch silent edits**: Get warned when `git diff` contains leftover hunks that no feature mentions, or edits in a listed file that touch none of the declared function/class names.

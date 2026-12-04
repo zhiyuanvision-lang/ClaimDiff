@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6
+
+- Unified Chinese and English marketplace display title to `AI Code Review & Git Diff · ClaimDiff` and optimized search keyword ordering across stores.
+
 ## 0.1.5
 
 - Added a custom editor for `.claimdiff/summary.md` in VS Code, Cursor, and Antigravity IDE, with an editor title action to open the change guide directly in the editor pane.
