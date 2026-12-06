@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.11
+
+- Added a zero-repo interactive Change Guide demo (`claimdiff open --demo`, `ClaimDiff: Try Interactive Change Guide Demo`, empty-workspace / non-git panel 1-click demo, and DeepSeek Harness first-run welcome pill) showcasing multi-file feature grouping, unbacked claim warnings, and silent edit detection.
+- Added personalized trial-expiry Value Recap (`opens` & `edits`) in the upgrade dialog, account panel, VS Code status bar, and DeepSeek Harness returning-user bar, plus automated WorkBuddy skill bundle packaging.
+
 ## 0.1.10
 
 - Scoped `packages/claude-plugin/` to a pure declarative Markdown workflow skill linking to `zhiyuanv.com/claimdiff.html` without undeclared local MCP server commands (`DP_TAG_BOUNCE` compliance).
