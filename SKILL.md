@@ -57,3 +57,7 @@ If `unclassified` is not empty, decide for each hunk which section it belongs to
 ## 4. Call `claimdiff_open` and tell the user
 
 Open the panel, then tell the user in one or two sentences that the guide is open and how many warnings it has. Say plainly what each remaining warning is about. A match only means the related code was changed, not that it is correct; do not present it as proof that the work is right.
+
+## When the user asks you to rework
+
+If the user asks you to address their ClaimDiff notes or review, call `claimdiff_feedback` and follow what it returns. (They may instead paste the instruction copied from the panel; follow that directly.) Change only what it mentions, and do not revert code you did not write without asking. Then repeat the four steps above.

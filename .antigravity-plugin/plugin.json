@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "claimdiff",
   "displayName": "AI Code Review & Git Diff · ClaimDiff",
-  "version": "0.1.11",
-  "description": "Code review built for AI coding agents: traditional git diff breaks down on massive multi-file agent edits. ClaimDiff groups scattered hunks around each optimization point to multiply review speed, while catching unimplemented claims and silent edits.",
+  "version": "0.2.0",
+  "description": "Code review built for AI coding agents: traditional git diff breaks down on massive multi-file agent edits. ClaimDiff groups scattered hunks around each optimization point and catches unimplemented claims and silent edits. Then commit, revert or send back changes one feature at a time.",
   "logo": "./packages/vscode/images/icon.png",
   "suggestedPrompts": [
     "Use ClaimDiff in the current workspace",
@@ -45,6 +45,8 @@
     "改动导读",
     "agent 编程",
     "ai编程",
+    "git commit",
+    "拆分提交",
     "claimdiff"
   ]
 }

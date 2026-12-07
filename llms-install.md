@@ -13,7 +13,7 @@ Add the following entry under `"mcpServers"`:
       "command": "npx",
       "args": ["-y", "claimdiff-mcp@latest", "mcp"],
       "disabled": false,
-      "autoApprove": ["claimdiff_check", "claimdiff_classify", "claimdiff_open"]
+      "autoApprove": ["claimdiff_check", "claimdiff_classify", "claimdiff_feedback", "claimdiff_open"]
     }
   }
 }
@@ -22,4 +22,4 @@ Add the following entry under `"mcpServers"`:
 ## Verification
 
 1. Ensure Node.js 18+ (`node -v`), `npx`, and `git` are available on the user's `PATH`.
-2. Once connected over `stdio`, ClaimDiff exposes `claimdiff_check`, `claimdiff_classify`, and `claimdiff_open`.
+2. Once connected over `stdio`, ClaimDiff exposes `claimdiff_check`, `claimdiff_classify`, `claimdiff_feedback`, and `claimdiff_open`.

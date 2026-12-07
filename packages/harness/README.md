@@ -9,6 +9,7 @@ AI agents routinely modify dozens of files and hundreds of lines in a single tur
 - **Click each claimed feature** to see the exact `git diff` hunks behind it.
 - **Catch unimplemented claims**: Highlights features in `.claimdiff/summary.md` that have no matching code changes.
 - **Catch silent edits**: Flags diff hunks that no feature mentions, as well as hunks in listed files that contain none of the declared function/class/key names.
+- **Finish the review**: see only what changed after a rework, send notes back to the agent, and revert or commit one feature at a time (uncommitted changes only; ClaimDiff does not check that the code still builds).
 - **100% Local Privacy**: Source code, git diffs, and summaries stay strictly on your machine. (A match only shows the related code was changed, not that it is bug-free.)
 
 ## Quick Install & Usage
@@ -18,5 +19,5 @@ dsh plugin --profile web add dsh-claimdiff
 ```
 
 1. Preview any document in DeepSeek Harness and click **`ClaimDiff`** in the top-right preview toolbar to open the change guide in the right sidebar.
-2. Includes a **3-day full-featured free trial** (no sign-in required), followed by a one-time lifetime Pro license across all supported IDEs & AI clients.
+2. Includes a **7-day full-featured free trial** (no sign-in required), followed by a one-time lifetime Pro license across all supported IDEs & AI clients.
 3. Official Website: https://www.zhiyuanv.com/claimdiff.html

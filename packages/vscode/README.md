@@ -20,6 +20,15 @@
 
 > **边界说明**：核对对上了只说明相关文件与符号确实被改过，不代表逻辑一定正确——ClaimDiff 帮你省去跨文件找改动的机械体力活，把注意力留给核心逻辑把关。
 
+## ✅ 审完就能处理完
+
+- **只看新变化**：agent 返工后，只看你上次看过之后新增或改过的代码。
+- **批注退回**：在功能点、改动块或某一行上写意见，生成返工指令交给 agent。
+- **按功能点撤销**：确认后改回原样，撤销前自动备份，可恢复最近一次。
+- **按功能点提交**：一次大改动拆成几个提交，钩子和签名照常，只提交不推送。
+
+撤销和提交只针对未提交的改动；ClaimDiff 不检查之后代码能否编译和运行。
+
 ## 🚀 30 秒快速使用
 
 1. **配合 AI 自动导读（推荐）**：在项目根目录运行一次：
@@ -31,7 +40,7 @@
 
 ## 🎁 免费试用与买断说明
 
-- **免登录免费试用 3 天**（包含全部核对与跳转功能，源码与改动 100% 留在本机）。
+- **免登录免费试用 7 天**（功能和 Pro 完全相同，源码与改动 100% 留在本机）。
 - 试用期结束后需一次性购买 **ClaimDiff Pro 终身版**（无按月自动续费，同一账号可在 VS Code、Cursor、Claude Code、Antigravity、DeepSeek Harness 多端通用，享 14 天无理由全额退款）。详见 [官方网站](https://www.zhiyuanv.com/software.html#claimdiff)。
 
 ---
@@ -49,6 +58,12 @@ When Cursor, Claude Code, Copilot, or DeepSeek modifies dozens of files and hund
 - **Catch unimplemented claims**: Get warned when the summary claims a feature or file path that has no matching change in `git diff`.
 - **Catch silent edits**: Get warned when `git diff` contains leftover hunks that no feature mentions, or edits in a listed file that touch none of the declared function/class names.
 - **100% Local Privacy**: Your source code, diffs, file paths, and summaries never leave your computer. (A match means the related code was changed, not that the logic is bug-free.)
+- **See only what is new** after the agent reworks its changes.
+- **Send it back**: write notes on a feature, hunk or line and turn them into a rework instruction.
+- **Revert by feature** after confirming; files are backed up first and the latest revert can be restored.
+- **Commit by feature**: split one large change into separate commits with your usual hooks and signing. Nothing is pushed.
+
+Revert and commit work on uncommitted changes only. ClaimDiff does not check that the code still builds afterwards.
 
 ### Quick Start
 1. **Auto-wire your project for Cursor or Claude Code**:
@@ -60,4 +75,4 @@ When Cursor, Claude Code, Copilot, or DeepSeek modifies dozens of files and hund
 2. **Manual Open**: Click the **ClaimDiff checklist icon** in the Source Control (`Git`) title bar, or run **`ClaimDiff: Open Change Guide`** from the Command Palette.
 
 ### Trial & Pricing
-Includes a **3-day full-featured free trial** (no sign-in required). After the trial, a one-time **ClaimDiff Pro** lifetime purchase unlocks all supported editors and AI clients with a 14-day full refund guarantee. Details at [zhiyuanv.com/claimdiff.html](https://www.zhiyuanv.com/claimdiff.html).
+Includes a **7-day full-featured free trial** (no sign-in required). After the trial, a one-time **ClaimDiff Pro** lifetime purchase unlocks all supported editors and AI clients with a 14-day full refund guarantee. Details at [zhiyuanv.com/claimdiff.html](https://www.zhiyuanv.com/claimdiff.html).

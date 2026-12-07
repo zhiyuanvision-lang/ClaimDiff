@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0
+
+- See only what was added or edited since you last looked.
+- Write notes on a feature, hunk or line and turn them into a rework instruction (`claimdiff_feedback`).
+- Revert a feature, group or hunk after confirmation, with a backup and restore.
+- Commit reviewed changes one feature at a time.
+- The free trial is now 7 days, with the full feature set.
+- Fixed the item actions being hidden on narrow panels.
+
 ## 0.1.11
 
 - Added a zero-repo interactive Change Guide demo (`claimdiff open --demo`, `ClaimDiff: Try Interactive Change Guide Demo`, empty-workspace / non-git panel 1-click demo, and DeepSeek Harness first-run welcome pill) showcasing multi-file feature grouping, unbacked claim warnings, and silent edit detection.

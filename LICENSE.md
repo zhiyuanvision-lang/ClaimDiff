@@ -1,6 +1,6 @@
 # ClaimDiff 最终用户许可协议 / End User License Agreement
 
-版本：2026-12-01
+版本：2026-12-07
 
 中文版与英文版具有同等效力；如有歧义，以中文版为准。
 
@@ -12,7 +12,7 @@
 
 ### 2. 免费试用
 
-首次使用起可免费试用 3 天，用于个人或商业用途，不需要登录。到期后需购买 Pro 才能继续使用本软件。
+首次使用起可免费试用 7 天，用于个人或商业用途，不需要登录。到期后需购买 Pro 才能继续使用本软件。
 
 ### 3. Pro 终身会员
 
@@ -31,8 +31,8 @@
 ### 6. 隐私
 
 - 你的代码、改动内容、总结、文件名和路径只在本机处理，不上传。
-- 为了解各客户端和功能的使用情况，本软件会向 `zhiyuanv.com` 发送匿名使用统计：随机生成的安装标识、软件版本、所在客户端、操作系统类型、界面语言、试用或 Pro 状态，以及打开软件、看到付费页的次数。服务器在收到统计时会记录来源 IP 地址，用于识别重复设备和判断所在地区。
-- 登录凭证、试用起始时间和改动记录保存在本机用户目录下的 `~/.claimdiff/`。
+- 为了解各客户端和功能的使用情况，本软件会向 `zhiyuanv.com` 发送匿名使用统计：随机生成的安装标识、软件版本、所在客户端、操作系统类型、界面语言、试用或 Pro 状态，以及打开软件、看到付费页和使用各项功能的次数（例如安装和启动、打开导读或示例、标记已读、审查完成、出现预警、导出、核对与归类、批注、读取返工指令、撤销、提交、点击到期提醒）。功能统计只有事件名称和次数，不含代码、批注内容、提交信息、文件名或路径。服务器在收到统计时会记录来源 IP 地址，用于识别重复设备和判断所在地区。
+- 登录凭证、试用起始时间、改动记录、审查状态和你写的批注（含所批注那一行代码）保存在本机用户目录下的 `~/.claimdiff/`。使用撤销功能时，被改动文件的备份保存在该项目自己的 git 仓库里（`refs/claimdiff/`）。
 - 购买时的付款信息由支付平台处理，我们只能看到订单号、商品和联系方式等平台提供的信息，用于确认支付、发放权益和售后。
 
 ### 7. 推荐内容
@@ -63,7 +63,7 @@ This agreement covers ClaimDiff's editor extension, its plugins for agent platfo
 
 ### 2. Free trial
 
-You may use all features for 3 days from first use, for personal or commercial work, at no cost and without signing in. A Pro purchase is required to continue using the Software after the trial.
+You may use all features for 7 days from first use, for personal or commercial work, at no cost and without signing in. A Pro purchase is required to continue using the Software after the trial.
 
 ### 3. Pro lifetime license
 
@@ -82,8 +82,8 @@ The Software checks whether an AI agent's summary corresponds to the code change
 ### 6. Privacy
 
 - Your code, changes, summaries, file names and paths are processed on your computer and are not uploaded.
-- To understand how each client and feature is used, the Software sends anonymous usage statistics to `zhiyuanv.com`: a randomly generated installation ID, the Software version, the client it runs in, the operating system type, the interface language, whether it is in trial or Pro, and how many times the Software was opened and the purchase page was shown. When it receives them, the server records the source IP address, which is used to recognise duplicate devices and the region.
-- The sign-in session, the trial start time and the edit log are stored on your computer under `~/.claimdiff/`.
+- To understand how each client and feature is used, the Software sends anonymous usage statistics to `zhiyuanv.com`: a randomly generated installation ID, the Software version, the client it runs in, the operating system type, the interface language, whether it is in trial or Pro, and how many times the Software was opened, the purchase page was shown and each feature was used (for example install and start, opening a guide or the demo, marking items read, completing a review, warnings shown, export, check and classification, notes, reading the rework instruction, revert, commit, clicks on the expiry reminder). Feature statistics contain only event names and counts, never code, note text, commit messages, file names or paths. When it receives them, the server records the source IP address, which is used to recognise duplicate devices and the region.
+- The sign-in session, the trial start time, the edit log, the review state and the notes you write (including the line of code a note is on) are stored on your computer under `~/.claimdiff/`. When you use revert, backups of the affected files are kept in that project's own git repository (`refs/claimdiff/`).
 - Payments are handled by the payment platform. We only see what it shares — order number, product and contact details — and use it to confirm payments, grant access and provide support.
 
 ### 7. Recommendations
