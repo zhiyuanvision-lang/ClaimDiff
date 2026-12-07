@@ -9,6 +9,7 @@
     <a href="https://open-vsx.org/extension/claimdiff/claimdiff-vscode"><img src="https://img.shields.io/open-vsx/v/claimdiff/claimdiff-vscode?style=for-the-badge&label=Cursor%20%2F%20Open%20VSX&color=059669" alt="Open VSX" /></a>
     <a href="https://marketplace.visualstudio.com/items?itemName=claimdiff.claimdiff-vscode"><img src="https://img.shields.io/visual-studio-marketplace/v/claimdiff.claimdiff-vscode?style=for-the-badge&label=VS%20Code&color=0284c7" alt="VS Code Marketplace" /></a>
     <a href="https://www.npmjs.com/package/claimdiff-mcp"><img src="https://img.shields.io/npm/v/claimdiff-mcp?style=for-the-badge&label=npm%20MCP&color=cb3837" alt="npm claimdiff-mcp" /></a>
+    <a href="https://glama.ai/mcp/servers/zhiyuanvision-lang/ClaimDiff"><img src="https://glama.ai/mcp/servers/zhiyuanvision-lang/ClaimDiff/badges/score.svg" alt="zhiyuanvision-lang/ClaimDiff MCP server" /></a>
   </p>
 
   <p>
@@ -60,7 +61,7 @@ dsh plugin --profile web add dsh-claimdiff
 
 | 所在平台 | 安装渠道 | 触发与打开方式 |
 | :--- | :--- | :--- |
-| **VS Code / Cursor / Windsurf / VSCodium** | 扩展商店搜索 **`ClaimDiff`** 安装（`claimdiff.claimdiff-vscode`） | Agent 改完代码自动打开；或点击左侧 Git 源代码管理栏顶部的 **核对图标（`打开改动导读`）** |
+| **VS Code / Cursor / Windsurf / TRAE / VSCodium** | 扩展商店搜索 **`ClaimDiff`** 安装（`claimdiff.claimdiff-vscode`），或从 GitHub Releases 下载 `.vsix` 离线安装 | Agent 改完代码自动打开；或点击左侧 Git 源代码管理栏顶部的 **核对图标（`打开改动导读`）** |
 | **Claude Code / Claude Desktop** | 执行 `/plugin marketplace add zhiyuanvision-lang/ClaimDiff` 再执行 `/plugin install claimdiff@claimdiff-marketplace`（或上方 `install --claude`） | Agent 完成改码后自动调用 `claimdiff` 技能写总结、核对并在对话内直接展开交互导读面板 |
 | **DeepSeek Harness** | 插件页添加 `dsh-claimdiff` 或运行 `dsh plugin --profile web add dsh-claimdiff` | 在文档预览工具栏点击 **`ClaimDiff`** 按钮，右侧分栏直接打开当前 Git 仓库的改动导读 |
 | **Google Antigravity** | 从 [GitHub Releases](https://github.com/zhiyuanvision-lang/ClaimDiff/releases) 下载 `claimdiff-antigravity-<版本>.zip` 安装 | 右侧辅助面板（Sidecar）直接打开 ClaimDiff 导读，点击改动块联动查看 |
