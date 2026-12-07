@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "claimdiff": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "claimdiff-mcp@0.1.11",
+        "mcp"
+      ]
+    }
+  }
+}
