@@ -1,6 +1,6 @@
-# AI Code Review & Git Diff · ClaimDiff
+# Git Diff & AI Code Review · ClaimDiff
 
-Code review purpose-built for AI coding agents. Traditional file-by-file `git diff` tools break down when Claude edits a dozen files and hundreds of lines in a single turn.
+Git diff & AI code review purpose-built for AI coding agents. Traditional file-by-file `git diff` tools break down when Claude edits a dozen files and hundreds of lines in a single turn.
 
 When Claude finishes editing code, **ClaimDiff** organizes scattered multi-file edits into a structured feature-by-feature review guide in `.claimdiff/summary.md`, mapping each change to its exact relative file paths and modified functions, classes, or routes — and cross-checking every claimed feature against the real `git diff` so unimplemented claims and unexplained edits are caught immediately.
 

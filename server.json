@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.zhiyuanvision-lang/claimdiff-ai-code-review-diff",
-  "title": "AI Code Review & Git Diff · ClaimDiff",
-  "description": "Agent-native code review: group massive git diffs by optimization point to multiply review speed.",
+  "title": "Git Diff & AI Code Review · ClaimDiff",
+  "description": "Git diff & AI code review: group multi-file diffs by feature, catch silent edits & split commits.",
   "version": "0.2.0",
   "websiteUrl": "https://zhiyuanv.com/claimdiff.html",
   "icons": [

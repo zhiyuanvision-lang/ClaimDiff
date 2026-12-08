@@ -1,6 +1,8 @@
-# ClaimDiff for Claude Code (Full Local Mod)
+# Git Diff & AI Code Review · ClaimDiff (Claude Code Full Local Mod)
 
-Code review purpose-built for AI coding agents — when Claude Code edits massive multi-file diffs that overwhelm traditional Git review tools, ClaimDiff aggregates scattered hunks around each optimization point to multiply review speed while flagging unimplemented claims and silent edits.
+Git diff & AI code review built for coding agents — when Claude Code edits massive multi-file diffs that overwhelm traditional Git review tools, ClaimDiff groups scattered hunks around each feature, flags unimplemented claims and silent edits 100% locally, and lets you commit, revert, or send rework feedback one feature at a time.
+
+![ClaimDiff — Group Multi-File AI Git Diffs by Feature, Catch Silent Edits & Split Commits](https://www.zhiyuanv.com/gifs/demo-claimdiff-en.gif)
 
 Full local Claude Code bundle containing the `claimdiff` skill, the local `stdio` MCP server (`claimdiff_check`, `claimdiff_classify`, `claimdiff_feedback`, `claimdiff_open`), and the `PostToolUse` hook that records edited files.
 

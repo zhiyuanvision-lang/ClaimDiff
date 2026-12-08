@@ -42887,7 +42887,14 @@ async function blobOf(root, path, content, dir) {
   (0, import_node_fs17.writeFileSync)(file2, content);
   return gitText(root, ["hash-object", "-w", `--path=${path}`, "--", file2]);
 }
-async function entriesFor(root, review, all, included, dir) {
+async function trustsFileMode(root) {
+  return await gitText(root, ["config", "--type=bool", "--get", "core.fileMode"]).catch(() => "") !== "false";
+}
+async function recordedMode(root, base, path) {
+  const entry = await gitText(root, ["ls-tree", base, "--", path]).catch(() => "");
+  return entry.split(" ")[0] === "100755" ? "100755" : "100644";
+}
+async function entriesFor(root, review, all, included, dir, trustMode) {
   const { path, oldPath, fileStatus } = all[0];
   const picked = all.filter((h2) => included.has(h2.id));
   const full = target(root, path);
@@ -42898,7 +42905,7 @@ async function entriesFor(root, review, all, included, dir) {
   }
   const stat2 = (0, import_node_fs17.lstatSync)(full, { throwIfNoEntry: false });
   if (!stat2) throw new RevertError("changed");
-  const mode = stat2.mode & 73 ? "100755" : "100644";
+  const mode = trustMode ? stat2.mode & 73 ? "100755" : "100644" : await recordedMode(root, review.base, oldPath ?? path);
   let content = (0, import_node_fs17.readFileSync)(full);
   if (picked.length !== all.length) {
     if (fileStatus === "added") throw new RevertError("unsupported", [path]);
@@ -42949,6 +42956,7 @@ async function applyCommits(root, review, groups) {
   const done = { shas: [], ids: /* @__PURE__ */ new Set() };
   const touched = /* @__PURE__ */ new Set();
   try {
+    const trustMode = await trustsFileMode(root);
     const planned = [];
     const included = /* @__PURE__ */ new Set();
     for (const group of groups) {
@@ -42958,7 +42966,7 @@ async function applyCommits(root, review, groups) {
       for (const id of ids) included.add(id);
       const entries = [];
       for (const all of byPath.values()) {
-        if (all.some((h2) => ids.includes(h2.id))) entries.push(...await entriesFor(root, review, all, included, dir));
+        if (all.some((h2) => ids.includes(h2.id))) entries.push(...await entriesFor(root, review, all, included, dir, trustMode));
       }
       planned.push({ ids, message: group.message.trim() + "\n", entries });
     }
