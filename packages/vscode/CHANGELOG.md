@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1
+
+- New store title and description: "Git Diff & AI Code Review · ClaimDiff", with search keywords and GitHub topics to match.
+- Refreshed demo GIFs and social preview.
+
 ## 0.2.0
 
 - See only what was added or edited since you last looked.
