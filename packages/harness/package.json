@@ -1,6 +1,6 @@
 {
   "name": "dsh-claimdiff",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Git diff & AI code review built for coding agents: group massive multi-file git diffs by feature, catch unimplemented claims and silent edits 100% locally, then commit, revert, or send feedback one feature at a time.",
   "type": "module",
   "homepage": "https://zhiyuanv.com/claimdiff.html",

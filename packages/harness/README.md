@@ -18,6 +18,6 @@ AI agents routinely modify dozens of files and hundreds of lines in a single tur
 dsh plugin --profile web add dsh-claimdiff
 ```
 
-1. Preview any document in DeepSeek Harness and click **`ClaimDiff`** in the top-right preview toolbar to open the change guide in the right sidebar.
+1. Open a new tab in the right sidebar and pick the **ClaimDiff** card on its guide page to open the change guide for the session's repository — or, while previewing any document, click **`ClaimDiff`** in the top-right preview toolbar.
 2. Includes a **7-day full-featured free trial** (no sign-in required), followed by a one-time lifetime Pro license across all supported IDEs & AI clients.
 3. Official Website: https://www.zhiyuanv.com/claimdiff.html

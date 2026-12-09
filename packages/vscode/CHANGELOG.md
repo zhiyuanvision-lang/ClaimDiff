@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2
+
+- Store listings now share one source (`listing.json`): the title "Git Diff & AI Code Review · ClaimDiff", core capabilities, and the same search keywords on every host.
+- Entry points are easier to find in DeepSeek Harness, Antigravity and Cursor.
+
 ## 0.2.1
 
 - New store title and description: "Git Diff & AI Code Review · ClaimDiff", with search keywords and GitHub topics to match.

@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "claimdiff",
   "displayName": "Git Diff & AI Code Review · ClaimDiff",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Git diff & AI code review built for coding agents: group massive multi-file git diffs by feature, catch unimplemented claims and silent edits 100% locally, then commit, revert, or send feedback one feature at a time.",
   "logo": "./packages/vscode/images/icon.png",
   "suggestedPrompts": [

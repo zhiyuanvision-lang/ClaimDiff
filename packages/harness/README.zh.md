@@ -16,6 +16,6 @@
 dsh plugin --profile web add dsh-claimdiff
 ```
 
-1. **右侧栏一键打开**：在 DeepSeek Harness 中预览文档时，点击右上角预览工具栏的 **`ClaimDiff`** 按钮，即可在右侧并排打开当前仓库的改动核对导读。
+1. **右侧栏一键打开**：打开右侧栏的新标签页（指南页），点击 **ClaimDiff** 卡片，即可打开当前会话所在仓库的改动核对导读；预览文档时也可以点击右上角预览工具栏的 **`ClaimDiff`** 按钮，在右侧并排打开。
 2. **7 天免登录免费试用**：首次使用自动享有 7 天全功能免费试用；一次买断 Pro 终身版即可在 DeepSeek Harness、Cursor、VS Code、Claude Code、Antigravity 全平台通用。
 3. **官方网站与说明**：https://www.zhiyuanv.com/claimdiff.html
