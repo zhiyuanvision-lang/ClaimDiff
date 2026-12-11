@@ -1,4 +1,4 @@
-# Git 代码审查与改动对比 · ClaimDiff（DeepSeek Harness 原生插件）
+# AI代码审查与Git拆分提交 · ClaimDiff（DeepSeek Harness 原生插件）
 
 **AI Agent 一次改几十个文件、上千行代码，传统按文件平铺的 Git Review 工具早已力不从心。**  
 **ClaimDiff** 专为 Agent 编程打造：在 **DeepSeek Harness 文档预览工具栏** 新增一键入口，围绕 Agent 输出的**每一个优化点与功能项自动聚合全部代码修改**，在右侧分栏生成按意图组织的**可点击改动导读**，成倍提升 Code Review 效率：

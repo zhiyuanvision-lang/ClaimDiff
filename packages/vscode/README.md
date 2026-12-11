@@ -1,4 +1,4 @@
-# Git 代码审查与改动对比 · ClaimDiff (Git Diff & AI Code Review)
+# AI代码审查与Git拆分提交 · ClaimDiff (Git Diff Review & Split Commit)
 
 **[English Guide ↓](#english-guide) · [🌐 官方网站与文档](https://www.zhiyuanv.com/claimdiff.html) · [📦 GitHub Releases](https://github.com/zhiyuanvision-lang/ClaimDiff/releases)**
 
@@ -47,7 +47,7 @@
 
 <a id="english-guide"></a>
 
-## English Guide — Git Diff & AI Code Review · ClaimDiff
+## English Guide — Git Diff Review & Split Commit · ClaimDiff
 
 **AI coding agents edit too much code for traditional Git review tools. ClaimDiff is purpose-built for agentic coding.**
 

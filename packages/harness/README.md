@@ -1,4 +1,4 @@
-# Git Diff & AI Code Review · ClaimDiff (for DeepSeek Harness)
+# Git Diff Review & Split Commit · ClaimDiff (for DeepSeek Harness)
 
 **Code review purpose-built for AI coding agents — right inside the DeepSeek Harness sidebar.**
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.3 (2026-12-11)
+
+- New store title "Git Diff Review & Split Commit · ClaimDiff", with a description and search keywords picked by what people type in each store.
+- Refreshed demo GIFs and social preview.
+
 ## 0.2.2
 
 - Store listings now share one source (`listing.json`): the title "Git Diff & AI Code Review · ClaimDiff", core capabilities, and the same search keywords on every host.

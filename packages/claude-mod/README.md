@@ -1,6 +1,6 @@
-# Git Diff & AI Code Review · ClaimDiff (Claude Code Full Local Mod)
+# Git Diff Review & Split Commit · ClaimDiff (Claude Code Full Local Mod)
 
-Git diff & AI code review built for coding agents — when Claude Code edits massive multi-file diffs that overwhelm traditional Git review tools, ClaimDiff groups scattered hunks around each feature, flags unimplemented claims and silent edits 100% locally, and lets you commit, revert, or send rework feedback one feature at a time.
+Git diff review & split commit for AI coding agents — when Claude Code edits massive multi-file diffs that overwhelm traditional Git review tools, ClaimDiff groups scattered hunks around each feature, flags unimplemented claims and silent edits 100% locally, and lets you commit, revert, or send rework feedback one feature at a time.
 
 ![ClaimDiff — Group Multi-File AI Git Diffs by Feature, Catch Silent Edits & Split Commits](https://www.zhiyuanv.com/gifs/demo-claimdiff-en.gif)
 
